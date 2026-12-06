@@ -4,7 +4,7 @@ Ein Protokoll für dezentrale Vertrauensnetzwerke basierend auf echten Begegnung
 
 **Status:** Draft. Diese Spezifikation ist oeffentlich einsehbar, aber noch nicht stabil und nicht produktionsreif. Breaking Changes sind bis `v1.0.0` ausdruecklich moeglich.
 
-**Generation:** Diese Spezifikation ist die zweite Generation des Protokolls. Obwohl sie noch ein Entwurf ist, läuft ihre Implementierung bereits produktiv in der [Web-of-Trust-App](https://web-of-trust.de) und im Real Life Stack (Implementierung: [`real-life-org/web-of-trust`](https://github.com/real-life-org/web-of-trust)). Ihr Nachfolger ist das **Real Life Trust Protocol (RLTP)**, die dritte Generation, in [`real-life-org/trust-protocol`](https://github.com/real-life-org/trust-protocol). Diese Spezifikation wird gepflegt, solange ausgelieferte Apps auf ihr laufen; Reparaturen gehen in Richtung der dritten Generation.
+**Generation:** Diese Spezifikation ist die zweite Generation des Protokolls. Ihre Implementierung ([`real-life-org/web-of-trust`](https://github.com/real-life-org/web-of-trust), Pakete `@web_of_trust/*`) läuft produktiv im Real Life Stack. Die Web-of-Trust-App läuft nicht mehr auf ihr: sie ist seit Version 3 auf dem Nachfolger, dem **Real Life Trust Protocol (RLTP)**, der dritten Generation, in [`real-life-org/trust-protocol`](https://github.com/real-life-org/trust-protocol). Wer eine neue App baut, fängt dort an. Diese Spezifikation wird gepflegt, solange der Real Life Stack auf ihr läuft; Reparaturen gehen in Richtung der dritten Generation.
 
 Zwei Menschen treffen sich, verifizieren ihre Identität, und stellen sich gegenseitig signierte Aussagen aus — kryptographisch verifizierbar, offline-fähig, ohne zentrale Instanz.
 
